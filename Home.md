@@ -19,10 +19,10 @@ gitGraph:
   merge hotfix id: "v0.0.2"
   checkout development
   commit id: "Merge fix/..."
-  branch feat
+  branch feat/fix
   commit id: "Added new feature"
   checkout development
-  merge feat id: "Merge feat/add..."
+  merge feat/fix id: "Merge feat/add..."
   checkout main
   merge development id: "v0.1.0"
 ```
