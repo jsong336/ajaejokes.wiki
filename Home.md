@@ -11,12 +11,12 @@ gitGraph:
   commit id: "v0.0.0"
   commit id: "v0.0.1"
   checkout main
-  branch hotfix/fix-urgent-issue
+  branch hotfix
   branch development
-  checkout hotfix/fix-urgent-issue
+  checkout hotfix
   commit id: "Fixed urgent issue"
   checkout main
-  merge hotfix/fix-urgent-issue id: "v0.0.2"
+  merge hotfix id: "v0.0.2"
   checkout development
   commit id: "Merge fix/..."
   branch feat
